@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="track.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>올쌤 블로그 소식 · 학습자료 | 별내 올셈수학학원</title>
+<meta name="description" content="별내동 올셈수학학원 원장 올쌤의 블로그 최신 글 모음. 초등 수학 학습 팁, 수업 소식, 시험 대비, 학원 공지를 한곳에서 확인하세요.">
+<link rel="canonical" href="https://allsem.vercel.app/blog.html">
+<meta name="robots" content="index,follow">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--blue:#1A63E6;--navy:#0F2D6B;--ink:#111827;--body:#4B5563;--mute:#9AA3B2;--line:#E5EAF2;--bg2:#F4F7FF;--yellow:#FFD233;--naver:#03C75A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,'Malgun Gothic',sans-serif;color:var(--ink);background:#fff;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.hdr{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+.hdr .in{max-width:880px;margin:0 auto;padding:0 16px;height:64px;display:flex;align-items:center;justify-content:space-between}
+.hdr img{height:34px;display:block}
+.hdr a.back{font-size:14px;font-weight:700;color:var(--navy);background:var(--bg2);padding:8px 14px;border-radius:999px}
+.top{background:linear-gradient(160deg,#2B83FF,#1448C8);color:#fff;padding:56px 16px 48px;text-align:center}
+.top h1{font-size:clamp(26px,4vw,36px);font-weight:800;letter-spacing:-0.03em}
+.top p{margin-top:8px;font-size:15px;color:rgba(255,255,255,.88)}
+.top a{display:inline-flex;align-items:center;gap:6px;margin-top:20px;background:var(--naver);color:#fff;font-weight:800;font-size:15px;padding:11px 20px;border-radius:999px}
+main{max-width:880px;margin:0 auto;padding:40px 16px 80px}
+.list{list-style:none;border-top:2px solid var(--ink)}
+.list li{border-bottom:1px solid var(--line)}
+.list a{display:grid;grid-template-columns:110px 1fr 24px;align-items:center;gap:16px;padding:22px 4px;font-size:17px;font-weight:600;transition:color .2s,padding .3s}
+.list a:hover{color:var(--blue);padding-left:10px}
+.list time{font-size:14px;color:var(--mute);font-weight:600}
+.list svg{width:20px;height:20px;color:var(--blue)}
+.empty{padding:40px 0;text-align:center;color:var(--body)}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.more a{display:block;border-radius:18px;padding:24px 22px;background:var(--bg2)}
+.more a.y{background:#FFF6D6}
+.more b{display:block;font-size:18px;color:var(--navy)}
+.more span{font-size:14px;color:var(--body)}
+.ft{background:var(--navy);color:rgba(255,255,255,.7);font-size:13px;padding:32px 16px;text-align:center;line-height:1.9}
+.ft a{color:#fff}
+@media (max-width:640px){.list a{grid-template-columns:1fr 20px;gap:4px 10px;font-size:15px;padding:18px 2px}.list time{grid-column:1/-1}.more{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="in"><a href="./"><img src="images/logo.png" alt="올셈수학학원"></a><a class="back" href="./">홈으로</a></div></header>
+<section class="top"><h1>올쌤 블로그 소식</h1><p>수업 소식, 초등 수학 학습 팁, 학원 공지를 모았어요.<br>블로그에 새 글이 올라오면 여기에도 자동으로 보여요.</p><a href="https://blog.naver.com/byeollaemathteacher" target="_blank" rel="noopener">네이버 블로그에서 보기</a></section>
+<main>
+  <ul class="list" id="blist"><li class="empty">글을 불러오는 중이에요…</li></ul>
+  <div class="more">
+    <a class="y" href="winter.html"><b>겨울방학 초등 무료 진단테스트</b><span>12월 중 평일 오후 · 주말, 4개 영역 진단과 결과 상담</span></a>
+    <a href="selftest.html"><b>3분 수학 레벨 자가진단</b><span>학년별 10문항으로 영역별 결과를 바로 확인해요</span></a>
+  </div>
+</main>
+<footer class="ft">올셈수학학원 · 학원 등록번호 제5175호 · 경기도 남양주시 별내3로 326, 402호 (별내동, 불암타워) · <a href="tel:010-4667-8123">010-4667-8123</a><br><a href="./">홈페이지</a> · <a href="inquiry.html">1:1 상담 문의</a> · <a href="privacy.html"><b>개인정보처리방침</b></a></footer>
+<script>
+(function () {
+  var ul = document.getElementById('blist');
+  var arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  function empty() { ul.innerHTML = '<li class="empty">지금은 글을 불러올 수 없어요. <a href="https://blog.naver.com/byeollaemathteacher" target="_blank" rel="noopener" style="color:#1A63E6;font-weight:700">네이버 블로그</a>에서 확인해 주세요.</li>'; }
+  fetch('/api/notice?n=20').then(function (r) { return r.json(); }).then(function (d) {
+    if (!d || !d.items || !d.items.length) return empty();
+    ul.innerHTML = '';
+    d.items.forEach(function (it) {
+      var li = document.createElement('li'), a = document.createElement('a'), t = document.createElement('time'), s = document.createElement('span');
+      a.href = it.link; a.target = '_blank'; a.rel = 'noopener';
+      t.textContent = it.date; s.textContent = it.title;
+      a.appendChild(t); a.appendChild(s); a.insertAdjacentHTML('beforeend', arrow);
+      li.appendChild(a); ul.appendChild(li);
+    });
+  }).catch(empty);
+})();
+</script>
+</body>
+</html>
