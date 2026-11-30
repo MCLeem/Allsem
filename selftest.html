@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<script defer src="/_vercel/insights/script.js"></script>
+<script src="track.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>초등 수학 레벨 자가진단 | 별내 올셈수학학원</title>
+<meta name="description" content="학년별 10문항, 3분이면 끝나는 초등 수학 레벨 자가진단. 계산력, 교과수학, 심화수학, 문장제 4개 영역 결과를 바로 확인하세요. 남양주 별내동 올셈수학학원.">
+<link rel="canonical" href="https://allsem.vercel.app/selftest.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="우리 아이 초등수학, 지금 몇 점일까? | 3분 자가진단">
+<meta property="og:description" content="학년별 10문항으로 계산력·교과·심화·문장제 4개 영역을 바로 확인해요.">
+<meta property="og:url" content="https://allsem.vercel.app/selftest.html">
+<meta property="og:image" content="https://allsem.vercel.app/images/og.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--blue:#1A63E6;--navy:#0F2D6B;--ink:#111827;--body:#4B5563;--mute:#9AA3B2;--line:#E5EAF2;--bg2:#F4F7FF;--yellow:#FFD233;--pink:#E5486F;--green:#16A34A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Pretendard Variable',Pretendard,-apple-system,system-ui,'Malgun Gothic',sans-serif;color:var(--ink);background:var(--bg2);line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased;min-height:100vh}
+a{color:inherit}
+.hdr{background:#fff;border-bottom:1px solid var(--line)}
+.hdr .in{max-width:720px;margin:0 auto;padding:0 16px;height:64px;display:flex;align-items:center;justify-content:space-between}
+.hdr img{height:34px;display:block}
+.hdr a.back{text-decoration:none;font-size:14px;font-weight:700;color:var(--navy);background:var(--bg2);padding:8px 14px;border-radius:999px}
+main{max-width:720px;margin:0 auto;padding:28px 16px 64px}
+.card{background:#fff;border-radius:22px;padding:32px 28px;box-shadow:0 20px 40px -28px rgba(15,45,107,.4)}
+.badge{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--yellow);color:var(--navy);font-size:13px;font-weight:800}
+h1{margin-top:14px;font-size:clamp(26px,5vw,34px);font-weight:800;line-height:1.3;letter-spacing:-0.035em;color:var(--navy)}
+.lead{margin-top:10px;color:var(--body);font-size:16px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.meta span{font-size:13px;font-weight:700;color:var(--navy);background:var(--bg2);padding:6px 12px;border-radius:999px}
+.gl{margin-top:26px;font-size:15px;font-weight:800;color:var(--navy)}
+.grades{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.grades button{font:inherit;cursor:pointer;border:2px solid var(--line);background:#fff;border-radius:16px;padding:18px 10px;text-align:center;transition:border-color .2s,transform .2s}
+.grades button:hover{border-color:var(--blue);transform:translateY(-2px)}
+.grades b{display:block;font-size:20px;color:var(--navy)}
+.grades span{font-size:13px;color:var(--mute)}
+.note{margin-top:18px;font-size:13px;color:var(--mute)}
+.bar{height:8px;background:var(--line);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:999px;transition:width .3s}
+.qhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:14px;font-weight:700;color:var(--mute)}
+.tag{font-size:12px;font-weight:800;color:var(--blue);background:var(--bg2);padding:4px 10px;border-radius:999px}
+.qtext{margin-top:22px;font-size:clamp(19px,3.6vw,23px);font-weight:700;line-height:1.55;letter-spacing:-0.02em;color:var(--ink)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.opts button{font:inherit;font-size:18px;font-weight:700;cursor:pointer;border:2px solid var(--line);background:#fff;border-radius:14px;padding:16px 12px;color:var(--navy);transition:border-color .15s,background .15s}
+.opts button:hover{border-color:var(--blue);background:#F8FAFF}
+.skip{display:block;margin:16px auto 0;font:inherit;font-size:14px;color:var(--mute);background:none;border:0;cursor:pointer;text-decoration:underline}
+.score{display:flex;align-items:flex-end;gap:8px;margin-top:16px}
+.score b{font-size:56px;line-height:1;font-weight:800;color:var(--blue);letter-spacing:-0.04em}
+.score span{font-size:20px;font-weight:700;color:var(--mute);padding-bottom:6px}
+.level{margin-top:14px;font-size:22px;font-weight:800;color:var(--navy);letter-spacing:-0.02em}
+.level+p{margin-top:6px;color:var(--body);font-size:15px}
+.cats{margin-top:24px;display:grid;gap:12px}
+.cat{display:grid;grid-template-columns:72px 1fr 44px;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--navy)}
+.cat .bar{height:12px}
+.cat.weak .bar i{background:var(--pink)}
+.cat em{font-style:normal;color:var(--body);text-align:right}
+.tip{margin-top:22px;background:#FFF8E1;border-radius:14px;padding:16px 18px;font-size:15px;color:#5C4400}
+.tip b{color:#8A5A00}
+.cta{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.btn{display:flex;align-items:center;justify-content:center;height:54px;border-radius:12px;font:inherit;font-size:16px;font-weight:800;border:0;cursor:pointer;text-decoration:none}
+.btn.y{background:var(--yellow);color:var(--navy)}
+.btn.p{background:var(--blue);color:#fff}
+.btn.s{background:var(--bg2);color:var(--navy)}
+.review{margin-top:28px}
+.review h2{font-size:17px;color:var(--navy)}
+.review ol{list-style:none;margin-top:10px;display:grid;gap:10px}
+.review li{border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--body)}
+.review li b{color:var(--ink)}
+.review .ok{color:var(--green);font-weight:800}
+.review .no{color:var(--pink);font-weight:800}
+.disc{margin-top:22px;font-size:12px;color:var(--mute);text-align:center}
+.ft{text-align:center;font-size:12px;color:var(--mute);padding:0 16px 40px;line-height:1.8}
+[hidden]{display:none!important}
+@media (max-width:480px){.card{padding:26px 20px}.grades b{font-size:18px}.opts button{font-size:17px;padding:14px 8px}}
+</style>
+</head>
+<body>
+<header class="hdr"><div class="in"><a href="./"><img src="images/logo.png" alt="올셈수학학원"></a><a class="back" href="./">홈으로</a></div></header>
+<main>
+  <section class="card" id="intro">
+    <span class="badge">3분 자가진단</span>
+    <h1>우리 아이 초등수학,<br>지금 어느 단계일까?</h1>
+    <p class="lead">학년별 10문항으로 계산력, 교과수학, 심화수학, 문장제 4개 영역을 바로 확인해 보세요.</p>
+    <div class="meta"><span>10문항</span><span>약 3~5분</span><span>결과 바로 확인</span><span>개인정보 입력 없음</span></div>
+    <p class="gl">올해(2026년) 학년을 골라 주세요</p>
+    <div class="grades">
+      <button type="button" data-g="0"><b>1·2학년</b><span>초1, 초2</span></button>
+      <button type="button" data-g="1"><b>3·4학년</b><span>초3, 초4</span></button>
+      <button type="button" data-g="2"><b>5·6학년</b><span>초5, 초6</span></button>
+    </div>
+    <p class="note">아이가 직접 풀고, 종이와 연필을 써도 괜찮아요. 모르는 문제는 '잘 모르겠어요'를 눌러 주세요.</p>
+  </section>
+
+  <section class="card" id="quiz" hidden>
+    <div class="qhead"><span id="q-no">1 / 10</span><span class="tag" id="q-tag">계산력</span></div>
+    <div class="bar"><i id="q-bar" style="width:10%"></i></div>
+    <p class="qtext" id="q-text"></p>
+    <div class="opts" id="q-opts"></div>
+    <button type="button" class="skip" id="q-skip">잘 모르겠어요</button>
+  </section>
+
+  <section class="card" id="result" hidden>
+    <span class="badge" id="r-grade">3·4학년 결과</span>
+    <div class="score"><b id="r-score">0</b><span>/ 10</span></div>
+    <p class="level" id="r-level"></p>
+    <p id="r-desc"></p>
+    <div class="cats" id="r-cats"></div>
+    <div class="tip" id="r-tip"></div>
+    <div class="cta">
+      <a class="btn y" id="r-apply" href="winter.html#apply">학원에서 정밀 진단 받기 (무료)</a>
+      <a class="btn p" href="tel:010-4667-8123">전화 상담 010-4667-8123</a>
+      <button type="button" class="btn s" id="r-share">다른 학부모님께 공유하기</button>
+      <button type="button" class="btn s" id="r-again">다른 학년 다시 풀기</button>
+    </div>
+    <div class="review"><h2>정답 확인</h2><ol id="r-list"></ol></div>
+    <p class="disc">간단한 자가진단이라 실제 실력과 다를 수 있어요. 정확한 진단은 학원 진단테스트(4개 영역, 학년별 진단지)로 확인해 드려요.</p>
+  </section>
+</main>
+<p class="ft">올셈수학학원 · 남양주시 별내3로 326, 불암타워 402호 · 010-4667-8123<br>학원 등록번호 제5175호</p>
+
+<script>
+(function () {
+  var CATS = ['계산력', '교과수학', '심화수학', '문장제'];
+  var SETS = [
+    { name: '1·2학년', grade: '초2', qs: [
+      { c: 0, q: '38 + 47 = ?', o: ['75', '85', '715', '95'], a: 1, e: '일의 자리 8 + 7 = 15에서 10을 받아올려 85예요.' },
+      { c: 0, q: '72 − 29 = ?', o: ['43', '53', '57', '47'], a: 0, e: '십의 자리에서 10을 받아내려 12 − 9 = 3, 6 − 2 = 4로 43이에요.' },
+      { c: 0, q: '7 × 8 = ?', o: ['54', '56', '63', '48'], a: 1, e: '칠팔 오십육, 56이에요.' },
+      { c: 1, q: '100이 3개, 10이 5개, 1이 8개인 수는?', o: ['358', '3058', '385', '853'], a: 0, e: '백의 자리 3, 십의 자리 5, 일의 자리 8이라 358이에요.' },
+      { c: 1, q: '1m 20cm는 몇 cm일까요?', o: ['12cm', '102cm', '120cm', '1020cm'], a: 2, e: '1m = 100cm이므로 100 + 20 = 120cm예요.' },
+      { c: 1, q: '짧은바늘이 3과 4 사이, 긴바늘이 6을 가리키면 몇 시 몇 분일까요?', o: ['3시 30분', '4시 30분', '6시 15분', '3시 6분'], a: 0, e: '긴바늘이 6이면 30분, 짧은바늘이 3과 4 사이면 3시예요.' },
+      { c: 2, q: '6 × □ < 40 에서 □ 안에 들어갈 수 있는 가장 큰 수는?', o: ['5', '6', '7', '8'], a: 1, e: '6 × 6 = 36은 40보다 작고, 6 × 7 = 42는 40보다 커요.' },
+      { c: 2, q: '숫자 카드 4, 1, 7 중 2장으로 만들 수 있는 가장 큰 두 자리 수와 가장 작은 두 자리 수의 합은?', o: ['88', '61', '85', '91'], a: 0, e: '가장 큰 수 74, 가장 작은 수 14이므로 74 + 14 = 88이에요.' },
+      { c: 3, q: '연필이 한 묶음에 6자루씩 4묶음 있어요. 동생에게 5자루를 주면 몇 자루가 남을까요?', o: ['19자루', '29자루', '15자루', '24자루'], a: 0, e: '6 × 4 = 24, 24 − 5 = 19자루예요.' },
+      { c: 3, q: '줄넘기를 어제 47번 했고, 오늘은 어제보다 18번 더 했어요. 이틀 동안 모두 몇 번 했을까요?', o: ['65번', '112번', '102번', '122번'], a: 1, e: '오늘은 47 + 18 = 65번, 이틀 합은 47 + 65 = 112번이에요.' }
+    ]},
+    { name: '3·4학년', grade: '초4', qs: [
+      { c: 0, q: '486 + 357 = ?', o: ['833', '843', '853', '743'], a: 1, e: '6 + 7 = 13, 8 + 5 + 1 = 14, 4 + 3 + 1 = 8로 843이에요.' },
+      { c: 0, q: '52 × 36 = ?', o: ['1872', '1862', '1772', '1882'], a: 0, e: '52 × 30 = 1560, 52 × 6 = 312, 합하면 1872예요.' },
+      { c: 0, q: '7.4 − 2.86 = ?', o: ['4.54', '4.64', '5.54', '4.44'], a: 0, e: '7.40 − 2.86처럼 자리를 맞춰 빼면 4.54예요.' },
+      { c: 1, q: '3/7 + 5/7 = ?', o: ['1과 1/7', '8/14', '1과 2/7', '2/7'], a: 0, e: '분모가 같으면 분자끼리 더해요. 8/7 = 1과 1/7이에요.' },
+      { c: 1, q: '삼각형의 두 각이 50°, 65°일 때 나머지 한 각의 크기는?', o: ['55°', '65°', '75°', '115°'], a: 1, e: '삼각형 세 각의 합은 180°예요. 180 − 50 − 65 = 65°.' },
+      { c: 1, q: '1억은 1000만의 몇 배일까요?', o: ['10배', '100배', '1000배', '10000배'], a: 0, e: '1000만이 10개 모이면 1억이에요.' },
+      { c: 2, q: '어떤 수에 6을 곱해야 할 것을 잘못하여 6으로 나누었더니 몫이 8이었어요. 바르게 계산한 값은?', o: ['288', '48', '54', '14'], a: 0, e: '어떤 수는 6 × 8 = 48이에요. 바르게 계산하면 48 × 6 = 288.' },
+      { c: 2, q: '숫자 카드 3, 0, 7, 5 중 3장으로 만들 수 있는 가장 큰 세 자리 수와 가장 작은 세 자리 수의 차는?', o: ['448', '418', '458', '753'], a: 0, e: '가장 큰 수 753, 0은 맨 앞에 올 수 없으니 가장 작은 수는 305. 753 − 305 = 448.' },
+      { c: 3, q: '사탕 156개를 한 봉지에 12개씩 담으면 몇 봉지가 될까요?', o: ['12봉지', '13봉지', '14봉지', '15봉지'], a: 1, e: '156 ÷ 12 = 13봉지예요.' },
+      { c: 3, q: '철사 3m 중에서 1m 45cm를 쓰고, 남은 철사를 똑같이 5도막으로 나누었어요. 한 도막은 몇 cm일까요?', o: ['31cm', '29cm', '35cm', '41cm'], a: 0, e: '남은 철사는 300 − 145 = 155cm, 155 ÷ 5 = 31cm예요.' }
+    ]},
+    { name: '5·6학년', grade: '초6', qs: [
+      { c: 0, q: '2/3 + 3/4 = ?', o: ['1과 5/12', '5/7', '1과 1/12', '1과 7/12'], a: 0, e: '통분하면 8/12 + 9/12 = 17/12 = 1과 5/12예요.' },
+      { c: 0, q: '3/4 ÷ 3/8 = ?', o: ['2', '9/32', '1/2', '1과 1/8'], a: 0, e: '나누는 분수를 뒤집어 곱해요. 3/4 × 8/3 = 2.' },
+      { c: 0, q: '2.4 × 1.25 = ?', o: ['3', '30', '0.3', '3.5'], a: 0, e: '24 × 125 = 3000이고 소수점 아래 세 자리이므로 3이에요.' },
+      { c: 1, q: '18과 24의 최소공배수는?', o: ['6', '48', '72', '144'], a: 2, e: '18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3이므로 최소공배수는 72예요.' },
+      { c: 1, q: '가로 5cm, 세로 4cm, 높이 3cm인 직육면체의 부피는?', o: ['47cm³', '60cm³', '94cm³', '120cm³'], a: 1, e: '가로 × 세로 × 높이 = 5 × 4 × 3 = 60cm³.' },
+      { c: 1, q: '비 3 : 5를 분수로 나타낸 비율은?', o: ['3/5', '5/3', '3/8', '5/8'], a: 0, e: '비율 = 비교하는 양 ÷ 기준량 = 3/5이에요.' },
+      { c: 2, q: '시험 4번의 평균이 85점이에요. 5번째 시험에서 몇 점을 받아야 5번의 평균이 87점이 될까요?', o: ['89점', '91점', '95점', '97점'], a: 2, e: '필요한 총점 87 × 5 = 435, 지금까지 85 × 4 = 340이므로 435 − 340 = 95점.' },
+      { c: 2, q: '가로와 세로의 비가 3 : 2이고 둘레가 40cm인 직사각형의 넓이는?', o: ['96cm²', '80cm²', '120cm²', '240cm²'], a: 0, e: '가로 + 세로 = 20cm, 3 : 2로 나누면 12cm와 8cm. 넓이 12 × 8 = 96cm².' },
+      { c: 3, q: '우유 2.4L를 0.3L씩 컵에 나누어 담으면 몇 컵이 될까요?', o: ['6컵', '7컵', '8컵', '9컵'], a: 2, e: '2.4 ÷ 0.3 = 24 ÷ 3 = 8컵이에요.' },
+      { c: 3, q: '우리 반 25명 중 6명이 안경을 써요. 안경을 쓴 학생은 반 전체의 몇 %일까요?', o: ['6%', '19%', '24%', '25%'], a: 2, e: '6/25 = 24/100 = 24%예요.' }
+    ]}
+  ];
+  var $ = function (id) { return document.getElementById(id); };
+  var set, idx, ans;
+  function track(name) { try { if (window.va) window.va('event', { name: name }); } catch (e) {} }
+
+  document.querySelectorAll('.grades button').forEach(function (b) {
+    b.addEventListener('click', function () { start(+b.getAttribute('data-g')); });
+  });
+  function start(g) {
+    set = SETS[g]; idx = 0; ans = [];
+    $('intro').hidden = true; $('result').hidden = true; $('quiz').hidden = false;
+    render(); track('selftest_start');
+    scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function render() {
+    var q = set.qs[idx];
+    $('q-no').textContent = (idx + 1) + ' / ' + set.qs.length;
+    $('q-tag').textContent = CATS[q.c];
+    $('q-bar').style.width = ((idx + 1) / set.qs.length * 100) + '%';
+    $('q-text').textContent = q.q;
+    var box = $('q-opts'); box.innerHTML = '';
+    q.o.forEach(function (t, i) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = t;
+      b.addEventListener('click', function () { pick(i); });
+      box.appendChild(b);
+    });
+  }
+  function pick(i) {
+    ans.push(i);
+    idx++;
+    if (idx < set.qs.length) render(); else finish();
+  }
+  $('q-skip').addEventListener('click', function () { pick(-1); });
+
+  function finish() {
+    $('quiz').hidden = true; $('result').hidden = false;
+    var score = 0, by = [0, 0, 0, 0], tot = [0, 0, 0, 0];
+    set.qs.forEach(function (q, i) { tot[q.c]++; if (ans[i] === q.a) { score++; by[q.c]++; } });
+    $('r-grade').textContent = set.name + ' 결과';
+    $('r-score').textContent = score;
+    var lv, ds;
+    if (score >= 9) { lv = '심화 도전 단계'; ds = '학년 내용을 잘 이해하고 있어요. 심화·사고력 문제로 한 단계 더 올라갈 준비가 됐어요.'; }
+    else if (score >= 7) { lv = '교과 안정 단계'; ds = '기본은 탄탄해요. 틀린 영역만 보완하면 심화로 넘어갈 수 있어요.'; }
+    else if (score >= 5) { lv = '보강이 필요한 단계'; ds = '이해한 부분과 흔들리는 부분이 섞여 있어요. 약한 영역을 먼저 채워 주는 게 좋아요.'; }
+    else { lv = '기초 다지기 단계'; ds = '지금 학년 개념과 계산을 다시 단단히 다지는 게 우선이에요. 방학이 따라잡기 가장 좋은 시기예요.'; }
+    $('r-level').textContent = lv; $('r-desc').textContent = ds;
+
+    var weak = [], cats = $('r-cats'); cats.innerHTML = '';
+    var minRate = 1;
+    for (var c = 0; c < 4; c++) minRate = Math.min(minRate, by[c] / tot[c]);
+    for (c = 0; c < 4; c++) {
+      var rate = by[c] / tot[c], isWeak = rate < 1 && rate === minRate;
+      if (isWeak) weak.push(CATS[c]);
+      var d = document.createElement('div'); d.className = 'cat' + (isWeak ? ' weak' : '');
+      d.innerHTML = '<span>' + CATS[c] + '</span><div class="bar"><i style="width:' + Math.round(rate * 100) + '%"></i></div><em>' + by[c] + '/' + tot[c] + '</em>';
+      cats.appendChild(d);
+    }
+    var TIPS = {
+      '계산력': '계산 실수는 습관에서 나와요. 매일 짧게라도 정확하게 푸는 연습이 효과가 커요.',
+      '교과수학': '개념을 말로 설명할 수 있는지 확인해 보세요. 설명이 막히는 단원이 보강할 곳이에요.',
+      '심화수학': '심화는 한 문제를 오래 생각하는 연습이 필요해요. 풀이 과정을 스스로 써 보게 해 주세요.',
+      '문장제': '문제를 읽고 식으로 바꾸는 연습이 필요해요. 구하는 것에 밑줄을 긋는 습관부터 시작해 보세요.'
+    };
+    $('r-tip').innerHTML = weak.length
+      ? '<b>보완하면 좋은 영역: ' + weak.join(', ') + '</b><br>' + weak.map(function (w) { return TIPS[w]; }).join(' ')
+      : '<b>모든 영역을 다 맞혔어요!</b><br>한 학년 위 심화 문제에 도전해 볼 만해요. 학원 진단테스트로 정확한 수준을 확인해 보세요.';
+
+    var summary = set.name + ' ' + score + '/10 (' + lv + (weak.length ? ', 약한 영역: ' + weak.join('·') : '') + ')';
+    $('r-apply').href = 'winter.html?grade=' + encodeURIComponent(set.grade) + '&self=' + encodeURIComponent(summary) + '#apply';
+
+    var list = $('r-list'); list.innerHTML = '';
+    set.qs.forEach(function (q, i) {
+      var ok = ans[i] === q.a, li = document.createElement('li');
+      li.innerHTML = '<span class="' + (ok ? 'ok' : 'no') + '">' + (ok ? '정답' : (ans[i] < 0 ? '건너뜀' : '오답')) + '</span> · ' + (i + 1) + '번 [' + CATS[q.c] + ']<br><b></b><br>정답: <b class="a"></b> — <span class="e"></span>';
+      li.querySelector('b').textContent = q.q; li.querySelector('.a').textContent = q.o[q.a]; li.querySelector('.e').textContent = q.e;
+      list.appendChild(li);
+    });
+    track('selftest_done');
+    scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  $('r-again').addEventListener('click', function () { $('result').hidden = true; $('intro').hidden = false; scrollTo({ top: 0, behavior: 'smooth' }); });
+  $('r-share').addEventListener('click', function () {
+    var url = 'https://allsem.vercel.app/selftest.html', text = '3분이면 끝나는 초등 수학 레벨 자가진단이에요. 계산력·교과·심화·문장제 결과가 바로 나와요.';
+    var b = this;
+    if (navigator.share) { navigator.share({ title: '초등 수학 레벨 자가진단', text: text, url: url }).catch(function () {}); return; }
+    var done = function () { b.textContent = '링크를 복사했어요'; setTimeout(function () { b.textContent = '다른 학부모님께 공유하기'; }, 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text + ' ' + url).then(done, done); else done();
+  });
+})();
+</script>
+</body>
+</html>
