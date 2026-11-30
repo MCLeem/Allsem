@@ -29,6 +29,9 @@
 - [1:1 상담 문의](https://allsem.vercel.app/inquiry.html)
 - [개인정보처리방침](https://allsem.vercel.app/privacy.html)
 - [이용약관](https://allsem.vercel.app/terms.html)
+- [겨울방학 초등 무료 수학 진단테스트 (12월 중 평일 오후·주말)](https://allsem.vercel.app/winter.html)
+- [초등 수학 레벨 자가진단 (학년별 10문항)](https://allsem.vercel.app/selftest.html)
+- [올쌤 블로그 소식 모음](https://allsem.vercel.app/blog.html)
 
 ## 부모님 소통 (월간 리포트)
 - 매달 월말 평가 후 단원별 결과, 부족한 단원과 보강 클리닉 계획, 선생님 코멘트, 다음 달 진도 계획을 보호자께 안내합니다.
