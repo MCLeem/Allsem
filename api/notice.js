@@ -2,6 +2,7 @@
 const BLOG_ID = 'byeollaemathteacher';
 const RSS_URL = 'https://rss.blog.naver.com/' + BLOG_ID + '.xml';
 const LIMIT = 4;
+const MAX = 20;
 
 function pick(block, tag) {
   const m = block.match(new RegExp('<' + tag + '[^>]*>([\\s\\S]*?)</' + tag + '>'));
@@ -24,6 +25,7 @@ function fmtDate(s) {
 }
 
 module.exports = async (req, res) => {
+  const n = Math.min(MAX, Math.max(1, parseInt((req.query && req.query.n) || LIMIT, 10) || LIMIT));
   try {
     const r = await fetch(RSS_URL, { headers: { 'User-Agent': 'Mozilla/5.0 (allsem.vercel.app notice)' } });
     if (!r.ok) throw new Error('RSS ' + r.status);
@@ -31,7 +33,7 @@ module.exports = async (req, res) => {
     const items = [];
     const re = /<item>([\s\S]*?)<\/item>/g;
     let m;
-    while ((m = re.exec(xml)) && items.length < LIMIT) {
+    while ((m = re.exec(xml)) && items.length < n) {
       const title = decode(pick(m[1], 'title'));
       let link = decode(pick(m[1], 'link')).split('?')[0];
       if (!title || !/^https:\/\/(m\.)?blog\.naver\.com\//.test(link)) continue;
