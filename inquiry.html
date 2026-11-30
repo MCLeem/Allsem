@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <script defer src="/_vercel/insights/script.js"></script>
+<script src="track.js"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1:1 상담 문의 | 별내 올셈수학</title>
@@ -113,6 +114,7 @@ textarea{min-height:180px;resize:vertical}
     if (tel.length < 9) { show(false, '연락처를 다시 확인해 주세요.'); f.querySelector('#f-tel').focus(); return; }
     var data = {};
     new FormData(f).forEach(function (v, k) { data[k] = v; });
+    data['유입경로'] = window.allsemFrom ? allsemFrom() : '';
     data._subject = '[올셈수학 1:1 문의] ' + data['문의유형'] + ' - ' + data['제목'];
     data._template = 'table';
     data._captcha = 'false';
